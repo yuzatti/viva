@@ -1,0 +1,16 @@
+TESTE DE CONEXÃO
+
+1. Abra o painel-rh.html.
+2. Clique em "Sincronizar sistema".
+3. Se não puxar da planilha, confira no Apps Script:
+
+Implantar > Gerenciar implantações > Editar
+
+Configurações:
+- Executar como: Você
+- Quem pode acessar: Qualquer pessoa
+
+URL configurada no sistema:
+https://script.google.com/macros/s/AKfycbyM9b0yfvO1HQjln8tbgKc2tFQVptoxIv-gaKtlAu4HEptlxcsen3NMCNiTePk7QRTT/exec
+
+Se mudar a implantação, copie a nova URL /exec e me envie.

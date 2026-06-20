@@ -1,0 +1,44 @@
+IMPORTANTE — ATUALIZAÇÃO DA PLANILHA
+
+Para a planilha registrar tudo corretamente:
+
+1. Abra a planilha:
+https://docs.google.com/spreadsheets/d/12c5_5xgbo1fAUaxb-6HYP--gDy_otm8EQ5wee0hoqbE/edit
+
+2. Vá em:
+Extensões > Apps Script
+
+3. Apague o código antigo.
+
+4. Cole o conteúdo do arquivo:
+apps-script-planilha.gs
+
+5. Clique em:
+Implantar > Nova implantação
+
+6. Tipo:
+App da Web
+
+7. Configurações:
+Executar como: você
+Quem pode acessar: Qualquer pessoa
+
+8. Copie a nova URL /exec, se mudar, e confira se ela está no painel-rh.html.
+
+Colunas registradas:
+- dados do candidato
+- status
+- tipo
+- empresa
+- vaga/código
+- usuário que adicionou
+- cargo de quem adicionou
+- usuário que atualizou
+- cargo de quem atualizou
+- data/hora da atualização
+- checklist de documentos do aprendiz
+- histórico de alterações
+
+
+URL atual configurada no sistema:
+https://script.google.com/macros/s/AKfycbyM9b0yfvO1HQjln8tbgKc2tFQVptoxIv-gaKtlAu4HEptlxcsen3NMCNiTePk7QRTT/exec
